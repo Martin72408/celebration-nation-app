@@ -6,6 +6,16 @@ This project reflects how I approach software: start from real needs, work withi
 
 ---
 
+## Prototype & Links
+
+Figma Prototype:
+https://www.figma.com/make/OrPPnyxLZKIku8Y09BoAvE/Nonprofit-Mobile-App-Design?t=DtWked8r749ksNws-1
+
+GitHub Repository:
+https://github.com/Martin72408/celebration-nation-app
+
+---
+
 ## Background
 
 I originally supported this nonprofit by volunteering at food, clothing, and school supply drives. When the organization needed help maintaining their website, I worked directly with the existing website source code rather than starting from scratch. I learned by reading the codebase, understanding how content and structure were already implemented, and making careful improvements without breaking existing functionality.
@@ -23,6 +33,25 @@ That experience became the foundation for Celebration Nation as a broader applic
 - Documented how backend logic and data flow would support the application
 
 This project is intentionally iterative and documentation-driven.
+
+---
+
+## App Screenshots (Figma Prototype)
+
+Home  
+![Home](figma/screenshots/home.png)
+
+Events  
+![Events](figma/screenshots/events.png)
+
+Involved  
+![Involved](figma/screenshots/involved.png)
+
+Resources  
+![Resources](figma/screenshots/resources.png)
+
+About  
+![About](figma/screenshots/about.png)
 
 ---
 
